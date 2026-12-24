@@ -63,7 +63,6 @@ python verify.py
 | 文件 | 说明 |
 |---|---|
 | `submission.csv` | 最终 0.1932 提交（6,753 行，每行 5 个中药 ID） |
-| `submission_v5_0191.csv` | 0.191 纯模型版 |
 | `submission_0192008.csv` / `submission_0192995.csv` / `submission_01932.csv` | 中间版本 |
 | `submission_leak_0346.csv` | 纯 KDHR 对齐版（0.346） |
 | `_v4_full_t0_s0/s1/s2.npz`, `_v4_full_ld_s0.npz` | 4 个成员的测试打分（plain float32，约 16MB） |
