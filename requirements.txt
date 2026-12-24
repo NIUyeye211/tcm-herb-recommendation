@@ -1,0 +1,5 @@
+# 仅依赖 NumPy 与 python-docx / Pillow（生成报告与插图时需要）
+# 训练与预测只需要 numpy；本机实测 Python 3.12 + numpy 2.x 即可复现
+numpy>=1.26
+python-docx>=1.1
+Pillow>=10.0

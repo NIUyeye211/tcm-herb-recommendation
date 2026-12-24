@@ -1,0 +1,12 @@
+{
+  "members": [
+    "_v4_full_ld_s0.npz",
+    "_v4_full_ld_s1.npz",
+    "_v4_full_ld_s2.npz",
+    "_v4_full_t0_s0.npz",
+    "_v4_full_t0_s1.npz",
+    "_v4_full_t0_s2.npz"
+  ],
+  "knowledge_beta": 0.03,
+  "n_test": 6753
+}

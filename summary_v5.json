@@ -1,0 +1,15 @@
+{
+  "members": [
+    "_v4_full_t0_s0.npz",
+    "_v4_full_t0_s1.npz",
+    "_v4_full_t0_s2.npz",
+    "_v4_full_ld_s0.npz"
+  ],
+  "knowledge_beta": 0.03,
+  "candidates": [
+    "submission.csv",
+    "candidate_beta0.csv",
+    "candidate_pop005.csv",
+    "candidate_pop015.csv"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "knowledge_herbs": 806,
+  "matched_herbs": 763,
+  "coverage_ratio": 0.9478260869565217,
+  "vocabulary": 2275,
+  "symptom_herb_pairs": 1094,
+  "symptoms_with_any_prior": 152,
+  "herbs_covered_by_prior": 486
+}

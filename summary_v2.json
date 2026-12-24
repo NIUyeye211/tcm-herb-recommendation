@@ -1,0 +1,21 @@
+{
+  "members": [
+    "A_s0",
+    "B_s0",
+    "C_s0",
+    "C_s1",
+    "C_s2",
+    "C_s0_eff"
+  ],
+  "member_files": [
+    "_v2_full_A_s0.npz",
+    "_v2_full_B_s0.npz",
+    "_v2_full_C_s0.npz",
+    "_v2_full_C_s1.npz",
+    "_v2_full_C_s2.npz",
+    "_v2_full_C_s0_eff.npz"
+  ],
+  "knowledge_beta": 0.03,
+  "n_test": 6753,
+  "submission": "C:\\Users\\Niuyeye\\Desktop\\研一课程\\算法\\solution3\\submission.csv"
+}

@@ -1,0 +1,47 @@
+{
+  "dataset": {
+    "train_records": 27012,
+    "test_records": 6753,
+    "herbs": 805,
+    "symptoms": 390,
+    "interactions": 175943,
+    "mean_symptoms_per_record": 1.4757885384273657,
+    "mean_items_per_record": 6.513512512957204,
+    "single_symptom_ratio_train": 0.7086850288760551,
+    "single_symptom_ratio_test": 0.6557085739671257,
+    "mean_symptoms_per_test_record": 1.573374796386791,
+    "unused_herbs": 130,
+    "unused_symptoms": 16,
+    "top5_herbs": [
+      {
+        "name": "甘草",
+        "records": 10151
+      },
+      {
+        "name": "当归",
+        "records": 5528
+      },
+      {
+        "name": "茯苓",
+        "records": 5463
+      },
+      {
+        "name": "人参",
+        "records": 5460
+      },
+      {
+        "name": "白术",
+        "records": 4018
+      }
+    ]
+  },
+  "distribution_shift": {
+    "tv_test_vs_train": 0.19192341490479395,
+    "tv_random_val_vs_train": 0.08960329137551057,
+    "exact_set_match_test_vs_train": 0.821116540796683,
+    "exact_set_match_val_vs_train": 0.8970751573491299,
+    "exact_set_match_idval_vs_idtrain": 0.8556624722427831,
+    "popularity_f1_random_val": 0.17505522726096726,
+    "popularity_f1_id_range_val": 0.17338147767592593
+  }
+}

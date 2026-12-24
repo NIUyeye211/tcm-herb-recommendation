@@ -1,0 +1,11 @@
+{
+  "members": [
+    "two768_s0",
+    "two768_s1",
+    "two768_s2",
+    "two768_ld_s0"
+  ],
+  "knowledge_beta": 0.03,
+  "n_test": 6753,
+  "submission": "C:\\Users\\Niuyeye\\Desktop\\研一课程\\算法\\solution3\\submission.csv"
+}
